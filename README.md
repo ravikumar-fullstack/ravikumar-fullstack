@@ -60,11 +60,4 @@ I am building my GitHub portfolio with practical projects covering:
 
 More projects coming soon!
 
-### 🤝 Connect With Me
-
-- GitHub: [Ravikumar Khatik](https://github.com/YOUR_USERNAME)
-- LinkedIn: [Add your LinkedIn profile URL]
-
----
-
 ⭐ *Thanks for visiting my GitHub profile! Feel free to explore my repositories and connect with me.*
